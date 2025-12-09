@@ -1,0 +1,40 @@
+<div class="products-page">
+  <div class="products-container">
+
+
+    <!-- Use @if template sugar with a simple condition (no `as` here) -->
+    @if (rows().length > 0) {
+      <cdk-virtual-scroll-viewport class="viewport" [itemSize]="ROW_HEIGHT">
+        <div *cdkVirtualFor="let row of rows(); trackBy: trackByRow" class="row"
+             [ngStyle]="{ 'grid-template-columns': 'repeat(' + columns() + ', 1fr)' }">
+          <div *ngFor="let product of row; trackBy: trackByProduct" class="product-card" role="article">
+            <div class="product-image-wrapper">
+              <img [src]="product.image" [alt]="product.name" class="product-image" />
+            </div>
+
+            <div class="product-content">
+              <h3 class="product-title">{{ product.name }}</h3>
+
+              <app-rating [rating]="product.rating || 4" [reviews]="product.reviews || 0"></app-rating>
+
+              <div class="product-price">
+                <span class="price-current">${{ product.price }}</span>
+                <span *ngIf="product.originalPrice" class="price-original">${{ product.originalPrice }}</span>
+              </div>
+
+              <div class="product-delivery">FREE delivery</div>
+
+              <div class="product-actions">
+                <button (click)="addToCart(product)" class="btn btn-primary">Add to Cart</button>
+                <button class="btn btn-secondary" (click)="viewProduct(product.id)">Buy now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </cdk-virtual-scroll-viewport>
+    } @else {
+      <div class="products-empty"><p class="products-loading">No products found.</p></div>
+    }
+
+  </div>
+</div>

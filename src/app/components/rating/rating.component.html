@@ -1,0 +1,7 @@
+<div class="rating" [class.rating-sm]="size === 'sm'" [class.rating-md]="size === 'md'" [class.rating-lg]="size === 'lg'">
+  <span class="rating-stars">{{ stars }}</span>
+  @if (reviews > 0) {
+    <span class="rating-reviews">({{ reviews }})</span>
+  }
+</div>
+

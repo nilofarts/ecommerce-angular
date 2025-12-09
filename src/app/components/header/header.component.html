@@ -1,0 +1,42 @@
+<header class="navbar">
+  <div class="navbar-container">
+    <div class="navbar-top">
+      <a routerLink="/" class="navbar-logo">amazon</a>
+      <div class="navbar-search">
+        <input 
+          type="text" 
+          placeholder="Search products..." 
+          class="search-input"
+          [value]="inputValue()"
+          (input)="onSearchInput($event)">
+        <button class="search-button" (click)="onSearch()">🔍</button>
+      </div>
+      <div class="navbar-actions">
+        <div class="navbar-item">
+          <div class="navbar-item-label">Hello, Sign in</div>
+          <div class="navbar-item-title">Account & Lists</div>
+        </div>
+        <div class="navbar-item">
+          <div class="navbar-item-label">Returns</div>
+          <div class="navbar-item-title">& Orders</div>
+        </div>
+        <a routerLink="/cart" class="navbar-cart">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-text">Cart</span>
+          @if (cartCount$ | async; as count) {
+            @if (count > 0) {
+              <span class="cart-badge">{{ count }}</span>
+            }
+          }
+        </a>
+      </div>
+    </div>
+    <nav class="navbar-menu">
+      <a routerLink="/" class="navbar-menu-item">All</a>
+      @for (cat of categories(); track cat) {
+        <a (click)="filterByCategory(cat)" class="navbar-menu-item">{{ cat }}</a>
+      }
+    </nav>
+  </div>
+</header>
+

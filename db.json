@@ -1,0 +1,165 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop Pro 15",
+      "price": 1299,
+      "description": "High-performance laptop with latest processor",
+      "image": "https://picsum.photos/200/200?random=1",
+      "category": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Wireless Mouse",
+      "price": 29,
+      "description": "Ergonomic wireless mouse with long battery life",
+      "image": "https://picsum.photos/200/200?random=2",
+      "category": "Electronics"
+    },
+    {
+      "id": 3,
+      "name": "Mechanical Keyboard",
+      "price": 89,
+      "description": "RGB mechanical keyboard with cherry switches",
+      "image": "https://picsum.photos/200/200?random=3",
+      "category": "Electronics"
+    },
+    {
+      "id": 4,
+      "name": "Cotton T-Shirt",
+      "price": 19,
+      "description": "Comfortable 100% cotton t-shirt",
+      "image": "https://picsum.photos/200/200?random=4",
+      "category": "Clothing"
+    },
+    {
+      "id": 5,
+      "name": "Denim Jeans",
+      "price": 59,
+      "description": "Classic fit denim jeans",
+      "image": "https://picsum.photos/200/200?random=5",
+      "category": "Clothing"
+    },
+    {
+      "id": 6,
+      "name": "Running Shoes",
+      "price": 99,
+      "description": "Lightweight running shoes with cushioning",
+      "image": "https://picsum.photos/200/200?random=6",
+      "category": "Sports"
+    },
+    {
+      "id": 7,
+      "name": "Yoga Mat",
+      "price": 24,
+      "description": "Non-slip yoga mat for all exercises",
+      "image": "https://picsum.photos/200/200?random=7",
+      "category": "Sports"
+    },
+    {
+      "id": 8,
+      "name": "Coffee Maker",
+      "price": 79,
+      "description": "Programmable coffee maker with timer",
+      "image": "https://picsum.photos/200/200?random=8",
+      "category": "Home"
+    },
+    {
+      "id": 9,
+      "name": "Desk Lamp",
+      "price": 34,
+      "description": "LED desk lamp with adjustable brightness",
+      "image": "https://picsum.photos/200/200?random=9",
+      "category": "Home"
+    },
+    {
+      "id": 10,
+      "name": "JavaScript Guide",
+      "price": 39,
+      "description": "Complete guide to modern JavaScript",
+      "image": "https://picsum.photos/200/200?random=10",
+      "category": "Books"
+    },
+    {
+      "id": 11,
+      "name": "Angular Framework Book",
+      "price": 45,
+      "description": "Learn Angular from basics to advanced",
+      "image": "https://picsum.photos/200/200?random=11",
+      "category": "Books"
+    },
+    {
+      "id": 12,
+      "name": "Smartphone X",
+      "price": 699,
+      "description": "Latest smartphone with advanced camera",
+      "image": "https://picsum.photos/200/200?random=12",
+      "category": "Electronics"
+    },
+    {
+      "id": 13,
+      "name": "Tablet Pro",
+      "price": 449,
+      "description": "10-inch tablet with high-resolution display",
+      "image": "https://picsum.photos/200/200?random=13",
+      "category": "Electronics"
+    },
+    {
+      "id": 14,
+      "name": "Winter Jacket",
+      "price": 129,
+      "description": "Warm winter jacket with waterproof coating",
+      "image": "https://picsum.photos/200/200?random=14",
+      "category": "Clothing"
+    },
+    {
+      "id": 15,
+      "name": "Baseball Cap",
+      "price": 15,
+      "description": "Adjustable baseball cap",
+      "image": "https://picsum.photos/200/200?random=15",
+      "category": "Clothing"
+    },
+    {
+      "id": 16,
+      "name": "Dumbbell Set",
+      "price": 79,
+      "description": "Adjustable dumbbell set 5-50 lbs",
+      "image": "https://picsum.photos/200/200?random=16",
+      "category": "Sports"
+    },
+    {
+      "id": 17,
+      "name": "Basketball",
+      "price": 29,
+      "description": "Official size basketball",
+      "image": "https://picsum.photos/200/200?random=17",
+      "category": "Sports"
+    },
+    {
+      "id": 18,
+      "name": "Throw Pillow Set",
+      "price": 34,
+      "description": "Set of 2 decorative throw pillows",
+      "image": "https://picsum.photos/200/200?random=18",
+      "category": "Home"
+    },
+    {
+      "id": 19,
+      "name": "Wall Clock",
+      "price": 24,
+      "description": "Modern wall clock with silent movement",
+      "image": "https://picsum.photos/200/200?random=19",
+      "category": "Home"
+    },
+    {
+      "id": 20,
+      "name": "TypeScript Handbook",
+      "price": 42,
+      "description": "Complete TypeScript programming guide",
+      "image": "https://picsum.photos/200/200?random=20",
+      "category": "Books"
+    }
+  ]
+}
+
